@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .main{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            margin: 40px;
+            background-color: blueviolet;
+            height: 100vh;
+        }
+        button{
+            width: 110px;
+            height: 50px;
+            margin: 10px;
+            border-radius: 10px;
+            cursor: pointer;
+            border: none;
+        }
+        #eat{
+                background-color: #2563EB;
+                color: white;
+        }
+        #sleep{
+            background-color: #10B981;
+            color: white;
+        }
+        #play{
+                background-color:#F97316 ;
+    
+            color: white;
+        }
+        img{
+            height: 300px;
+            width: 300px;
+            border-radius: 50%;
+        }
+
+    </style>
+</head>
+<body>
+    
+    <div class="main">
+        <img id="normal_img" src="https://media.tenor.com/Ile97eFHbdIAAAA1/doggy-cute.webp">
+        
+        <div>
+        <button id="eat" onclick="dog_activities('https://media.tenor.com/Lkg_esx-hPYAAAA1/dog-eating.webp')">Eating</button>
+        <button id="sleep" onclick="dog_activities('https://media.tenor.com/bdXfV-9Cv2IAAAAm/goldenretriever-pjs.webp')">Sleeping</button>
+        <button id="play" onclick="dog_activities('https://media.tenor.com/Rnc14kso1M4AAAAm/dog-playful.webp')">Playing</button>
+        </div>
+    </div>
+    <script>
+        function dog_activities(url){
+            let a = document.getElementById("normal_img")
+            a.src = url
+        }
+    </script>
+    
+</body>
+</html>
